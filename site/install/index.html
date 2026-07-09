@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MEMIA BPOS — Installation locale</title>
+  <meta name="description" content="Installez MEMIA BPOS Community en local : source-available, CLI, MCP, Git et Obsidian. Mémoire locale, connecteurs génériques, dry-run.">
+  <link rel="icon" type="image/png" href="/assets/logos/memia-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/app.css">
+  <style>
+    .terminal{font-family:var(--font-mono);font-size:.85rem;background:#23282F;color:#F6F1EA;border-radius:var(--radius-sm);
+      padding:18px 20px;line-height:1.7;overflow-x:auto;white-space:pre;margin-top:10px}
+    .terminal .c{color:#BC7E5E}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="MEMIA BPOS">
+        <img src="/assets/logos/memia-logo-horizontal.png" alt="MEMIA" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+        <span class="wordmark" style="display:none">MEMIA</span><span class="brand-badge">BPOS</span>
+      </a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="/#produit"><span data-lang="fr">Produit</span><span data-lang="en" hidden>Product</span></a>
+        <a href="/connectors/"><span data-lang="fr">Connecteurs</span><span data-lang="en" hidden>Connectors</span></a>
+        <a href="/#agents">Agents</a>
+        <a href="/cloud/">MEMIA Cloud</a>
+        <a href="/security/"><span data-lang="fr">Sécurité</span><span data-lang="en" hidden>Security</span></a>
+        <div class="lang-toggle" role="group" aria-label="Langue"><button data-set-lang="fr">FR</button><button data-set-lang="en">EN</button></div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:56px">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span data-lang="fr">Installation locale</span><span data-lang="en" hidden>Local install</span></p>
+          <h1><span data-lang="fr">MEMIA BPOS Community, chez vous.</span><span data-lang="en" hidden>MEMIA BPOS Community, on your machine.</span></h1>
+          <p class="lead"><span data-lang="fr">Source-available, auto-hébergé et gratuit. Pour les builders qui veulent la mémoire en local avant MEMIA Cloud.</span><span data-lang="en" hidden>Source-available, self-hosted and free. For builders who want memory locally before MEMIA Cloud.</span></p>
+        </div>
+
+        <div class="split">
+          <div>
+            <h3><span data-lang="fr">1. Bootstrap</span><span data-lang="en" hidden>1. Bootstrap</span></h3>
+            <p class="muted"><span data-lang="fr">Node 20+ requis. Git et Obsidian activables au bootstrap.</span><span data-lang="en" hidden>Node 20+ required. Git and Obsidian can be enabled at bootstrap.</span></p>
+            <div class="terminal"><span class="c">$</span> npx @kairros/memia-bpos bootstrap ./MEMIA --git --obsidian
+<span class="c">$</span> cd MEMIA
+<span class="c">$</span> memia status</div>
+
+            <h3 style="margin-top:26px"><span data-lang="fr">2. Premiers gestes</span><span data-lang="en" hidden>2. First moves</span></h3>
+            <div class="terminal"><span class="c">$</span> memia new project "<span data-lang="fr">Premier projet</span><span data-lang="en" hidden>First project</span>" --domain Ops
+<span class="c">$</span> memia new capture "<span data-lang="fr">Décision à ne pas perdre</span><span data-lang="en" hidden>Decision not to lose</span>"
+<span class="c">$</span> memia connector list
+<span class="c">$</span> memia connector probe local-files</div>
+
+            <div class="cta-row" style="margin-top:22px">
+              <a class="btn secondary" href="/security/"><span data-lang="fr">Voir la sécurité</span><span data-lang="en" hidden>See security</span></a>
+              <a class="btn ghost" href="/cloud/"><span data-lang="fr">Ou passer par MEMIA Cloud →</span><span data-lang="en" hidden>Or go with MEMIA Cloud →</span></a>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3><span data-lang="fr">Inclus dans Community</span><span data-lang="en" hidden>Included in Community</span></h3>
+            <div class="checklist">
+              <div class="check"><span data-lang="fr">Mémoire locale IPCRWA (Inbox, Projets, Run, Ressources, Workspaces, Archives)</span><span data-lang="en" hidden>Local IPCRWA memory (Inbox, Projects, Run, Resources, Workspaces, Archives)</span></div>
+              <div class="check"><span data-lang="fr">CLI, serveur MCP, Git, Obsidian</span><span data-lang="en" hidden>CLI, MCP server, Git, Obsidian</span></div>
+              <div class="check">200+ agents <span data-lang="fr">+ 12 cœur + board</span><span data-lang="en" hidden>+ 12 core + board</span></div>
+              <div class="check"><span data-lang="fr">Connecteurs génériques (fichiers, webhook, API, MCP) + dry-run</span><span data-lang="en" hidden>Generic connectors (files, webhook, API, MCP) + dry-run</span></div>
+              <div class="check"><span data-lang="fr">Gouvernance L0–L5, gate anti-fuite</span><span data-lang="en" hidden>L0–L5 governance, leak-check gate</span></div>
+            </div>
+            <div class="notice" style="margin-top:16px"><span data-lang="fr">Le confort managé — sync toujours active, connecteurs brandés, approbations, équipe — arrive avec MEMIA Cloud.</span><span data-lang="en" hidden>Managed comfort — always-on sync, branded connectors, approvals, team — comes with MEMIA Cloud.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><div class="footer-legal">© 2026 Kairros — MEMIA BPOS. <a href="/">← <span data-lang="fr">Retour</span><span data-lang="en" hidden>Home</span></a></div></div>
+  </footer>
+  <script src="/assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MEMIA BPOS — Connecteurs</title>
+  <meta name="description" content="Branchez vos surfaces de travail via MEMIA Gateway : natif, MCP, Gateway ou via assistant. Badges honnêtes selon la capacité réellement disponible.">
+  <link rel="icon" type="image/png" href="/assets/logos/memia-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="MEMIA BPOS">
+        <img src="/assets/logos/memia-logo-horizontal.png" alt="MEMIA" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+        <span class="wordmark" style="display:none">MEMIA</span><span class="brand-badge">BPOS</span>
+      </a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="/#produit"><span data-lang="fr">Produit</span><span data-lang="en" hidden>Product</span></a>
+        <a href="/#agents">Agents</a>
+        <a href="/cloud/">MEMIA Cloud</a>
+        <a href="/pricing/"><span data-lang="fr">Tarifs</span><span data-lang="en" hidden>Pricing</span></a>
+        <a href="/security/"><span data-lang="fr">Sécurité</span><span data-lang="en" hidden>Security</span></a>
+        <div class="lang-toggle" role="group" aria-label="Langue"><button data-set-lang="fr">FR</button><button data-set-lang="en">EN</button></div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:56px">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span data-lang="fr">Connecteurs</span><span data-lang="en" hidden>Connectors</span></p>
+          <h1><span data-lang="fr">Branchez presque n'importe quelle surface.</span><span data-lang="en" hidden>Connect almost any surface.</span></h1>
+          <p class="lead"><span data-lang="fr">Selon l'outil, MEMIA se connecte en natif, via MCP, via OAuth, clé API, webhook, email entrant ou import. L'assistant connecteur vous guide et vérifie ce qui est réellement disponible avant de synchroniser.</span><span data-lang="en" hidden>Depending on the tool, MEMIA connects natively, via MCP, OAuth, API key, webhook, inbound email or import. The connector assistant guides you and checks what is actually available before syncing.</span></p>
+        </div>
+
+        <div class="legend" style="margin-bottom:26px">
+          <div><span class="badge native">Native ✓</span> <span data-lang="fr">Livré et vérifiable dans le package (générique).</span><span data-lang="en" hidden>Shipped and verifiable in the package (generic).</span></div>
+          <div><span class="badge scaffold">Native · scaffold</span> <span data-lang="fr">Contrat livré, à activer avec vos accès.</span><span data-lang="en" hidden>Contract shipped, activate with your credentials.</span></div>
+          <div><span class="badge mcp">MCP</span> <span data-lang="fr">Serveur MCP compatible.</span><span data-lang="en" hidden>Compatible MCP server.</span></div>
+          <div><span class="badge gateway">Gateway</span> <span data-lang="fr">Porte standard MEMIA Gateway.</span><span data-lang="en" hidden>MEMIA Gateway standard door.</span></div>
+        </div>
+
+        <div class="grid cols-2">
+          <div class="card"><h3>💬 Communication</h3><div class="conn-list">
+            <div class="conn"><span>WhatsApp</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span>Telegram</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span>Signal</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span>Discord</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span>Slack</span><span class="badge mcp">MCP</span></div>
+            <div class="conn"><span>Microsoft Teams</span><span class="badge gateway">Gateway</span></div>
+          </div></div>
+
+          <div class="card"><h3>✉️ Email</h3><div class="conn-list">
+            <div class="conn"><span>Gmail (IMAP)</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span>Outlook (Graph)</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span data-lang="fr">IMAP générique</span><span data-lang="en" hidden>Generic IMAP</span><span class="badge gateway">Gateway</span></div>
+          </div></div>
+
+          <div class="card"><h3>📅 <span data-lang="fr">Calendrier &amp; réunions</span><span data-lang="en" hidden>Calendar &amp; meetings</span></h3><div class="conn-list">
+            <div class="conn"><span>Google Calendar</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span>Outlook Calendar</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span>Zoom</span><span class="badge gateway">Gateway</span></div>
+            <div class="conn"><span>Google Meet</span><span class="badge gateway">Gateway</span></div>
+          </div></div>
+
+          <div class="card"><h3>📁 <span data-lang="fr">Fichiers &amp; knowledge</span><span data-lang="en" hidden>Files &amp; knowledge</span></h3><div class="conn-list">
+            <div class="conn"><span data-lang="fr">Fichiers locaux</span><span data-lang="en" hidden>Local files</span><span class="badge native">Native ✓</span></div>
+            <div class="conn"><span>Notion</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span>Google Drive</span><span class="badge gateway">Gateway</span></div>
+            <div class="conn"><span>OneDrive / SharePoint</span><span class="badge gateway">Gateway</span></div>
+          </div></div>
+
+          <div class="card"><h3>🛠️ <span data-lang="fr">Produit &amp; engineering</span><span data-lang="en" hidden>Product &amp; engineering</span></h3><div class="conn-list">
+            <div class="conn"><span>GitHub</span><span class="badge mcp">MCP</span></div>
+            <div class="conn"><span>GitLab</span><span class="badge gateway">Gateway</span></div>
+            <div class="conn"><span>Linear</span><span class="badge gateway">Gateway</span></div>
+            <div class="conn"><span>Jira</span><span class="badge gateway">Gateway</span></div>
+            <div class="conn"><span>Asana</span><span class="badge gateway">Gateway</span></div>
+          </div></div>
+
+          <div class="card"><h3>📈 <span data-lang="fr">CRM &amp; sales</span><span data-lang="en" hidden>CRM &amp; sales</span></h3><div class="conn-list">
+            <div class="conn"><span>HubSpot</span><span class="badge gateway">Gateway</span></div>
+            <div class="conn"><span>Salesforce</span><span class="badge gateway">Gateway</span></div>
+            <div class="conn"><span>Pipedrive</span><span class="badge gateway">Gateway</span></div>
+            <div class="conn"><span>Airtable</span><span class="badge gateway">Gateway</span></div>
+          </div></div>
+
+          <div class="card"><h3>⚙️ <span data-lang="fr">Automatisation &amp; API</span><span data-lang="en" hidden>Automation &amp; API</span></h3><div class="conn-list">
+            <div class="conn"><span>Webhook MEMIA</span><span class="badge native">Native ✓</span></div>
+            <div class="conn"><span data-lang="fr">API générique (REST)</span><span data-lang="en" hidden>Generic API (REST)</span><span class="badge native">Native ✓</span></div>
+            <div class="conn"><span data-lang="fr">MCP générique</span><span data-lang="en" hidden>Generic MCP</span><span class="badge native">Native ✓</span></div>
+            <div class="conn"><span>RSS / Atom</span><span class="badge scaffold">Native · scaffold</span></div>
+            <div class="conn"><span>Typeform</span><span class="badge gateway">Gateway</span></div>
+            <div class="conn"><span>Zapier · Make · n8n</span><span class="badge gateway">Gateway</span></div>
+          </div></div>
+
+          <div class="card" style="background:linear-gradient(160deg,var(--copper-soft),var(--surface))">
+            <h3>MEMIA Gateway</h3>
+            <p><span data-lang="fr">La couche propriétaire qui choisit la bonne méthode de connexion selon l'outil et les droits fournis. Une porte standard pour tout signal métier.</span><span data-lang="en" hidden>The proprietary layer that picks the right connection method per tool and granted rights. One standard door for any business signal.</span></p>
+            <a class="btn primary" href="/cloud/" style="margin-top:10px"><span data-lang="fr">Connecteurs managés en Cloud</span><span data-lang="en" hidden>Managed connectors in Cloud</span></a>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin:48px auto 24px">
+          <h2><span data-lang="fr">Créer un connecteur</span><span data-lang="en" hidden>Create a connector</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step"><h4><span data-lang="fr">Choisir la surface</span><span data-lang="en" hidden>Choose the surface</span></h4><p><span data-lang="fr">Une famille, un outil, ou « Autre ».</span><span data-lang="en" hidden>A family, a tool, or "Other".</span></p></div>
+          <div class="step"><h4><span data-lang="fr">Choisir l'accès</span><span data-lang="en" hidden>Choose access</span></h4><p><span data-lang="fr">MCP, OAuth, clé API, application password, webhook, email entrant, import.</span><span data-lang="en" hidden>MCP, OAuth, API key, application password, webhook, inbound email, import.</span></p></div>
+          <div class="step"><h4><span data-lang="fr">Tester</span><span data-lang="en" hidden>Test</span></h4><p><span data-lang="fr">Accès vérifié sur un échantillon.</span><span data-lang="en" hidden>Access verified on a sample.</span></p></div>
+          <div class="step"><h4><span data-lang="fr">Mapper</span><span data-lang="en" hidden>Map</span></h4><p><span data-lang="fr">Vers les captures MEMIA.</span><span data-lang="en" hidden>To MEMIA captures.</span></p></div>
+          <div class="step"><h4><span data-lang="fr">Synchroniser</span><span data-lang="en" hidden>Sync</span></h4><p><span data-lang="fr">Lecture seule d'abord.</span><span data-lang="en" hidden>Read-only first.</span></p></div>
+          <div class="step"><h4><span data-lang="fr">Actions validées</span><span data-lang="en" hidden>Gated actions</span></h4><p><span data-lang="fr">Sensibles seulement sous validation.</span><span data-lang="en" hidden>Sensitive only with approval.</span></p></div>
+        </div>
+
+        <div class="notice" style="margin-top:30px">
+          <span data-lang="fr">Les logos ci-dessus représentent des surfaces connectables. Le badge reflète la capacité réellement disponible aujourd'hui, pas une intégration native garantie. « Native ✓ » est réservé aux connecteurs génériques livrés et exécutables dans le package.</span><span data-lang="en" hidden>The logos above represent connectable surfaces. The badge reflects the capability actually available today, not a guaranteed native integration. "Native ✓" is reserved for the generic connectors shipped and runnable in the package.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><div class="footer-legal">© 2026 Kairros — MEMIA BPOS. <span data-lang="fr">Marques tierces citées à titre descriptif.</span><span data-lang="en" hidden>Third-party marks cited descriptively.</span> <a href="/">← <span data-lang="fr">Retour</span><span data-lang="en" hidden>Home</span></a></div></div>
+  </footer>
+  <script src="/assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MEMIA BPOS — Sécurité &amp; maîtrise</title>
+  <meta name="description" content="Local-first, secrets hors Git, lecture seule par défaut, actions sensibles bloquées sans validation. Le modèle de sécurité MEMIA.">
+  <link rel="icon" type="image/png" href="/assets/logos/memia-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="MEMIA BPOS">
+        <img src="/assets/logos/memia-logo-horizontal.png" alt="MEMIA" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+        <span class="wordmark" style="display:none">MEMIA</span><span class="brand-badge">BPOS</span>
+      </a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="/#produit"><span data-lang="fr">Produit</span><span data-lang="en" hidden>Product</span></a>
+        <a href="/connectors/"><span data-lang="fr">Connecteurs</span><span data-lang="en" hidden>Connectors</span></a>
+        <a href="/#agents">Agents</a>
+        <a href="/cloud/">MEMIA Cloud</a>
+        <a href="/pricing/"><span data-lang="fr">Tarifs</span><span data-lang="en" hidden>Pricing</span></a>
+        <div class="lang-toggle" role="group" aria-label="Langue"><button data-set-lang="fr">FR</button><button data-set-lang="en">EN</button></div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:56px">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span data-lang="fr">Sécurité &amp; maîtrise</span><span data-lang="en" hidden>Security &amp; control</span></p>
+          <h1><span data-lang="fr">Local-first, gouverné, inspectable.</span><span data-lang="en" hidden>Local-first, governed, inspectable.</span></h1>
+          <p class="lead"><span data-lang="fr">MEMIA garde la mémoire dans une instance que vous contrôlez. Rien de sensible ne part sans votre accord.</span><span data-lang="en" hidden>MEMIA keeps memory in an instance you control. Nothing sensitive ships without your approval.</span></p>
+        </div>
+
+        <div class="grid cols-3">
+          <div class="card"><h3><span data-lang="fr">Secrets hors Git</span><span data-lang="en" hidden>Secrets out of Git</span></h3><p><span data-lang="fr">Les connecteurs manipulent des références de secrets (Keychain, Vault, variable d'environnement), jamais les valeurs en clair.</span><span data-lang="en" hidden>Connectors use secret references (Keychain, Vault, env var), never plaintext values.</span></p></div>
+          <div class="card"><h3><span data-lang="fr">Lecture seule par défaut</span><span data-lang="en" hidden>Read-only by default</span></h3><p><span data-lang="fr">Un connecteur lit et prépare. L'écriture directe est désactivée tant qu'elle n'est pas explicitement accordée.</span><span data-lang="en" hidden>A connector reads and prepares. Direct writing is off until explicitly granted.</span></p></div>
+          <div class="card"><h3><span data-lang="fr">Dry-run avant sync</span><span data-lang="en" hidden>Dry-run before sync</span></h3><p><span data-lang="fr">Un échantillon et un essai à blanc précèdent toute synchronisation réelle.</span><span data-lang="en" hidden>A sample and a dry-run precede any real sync.</span></p></div>
+          <div class="card"><h3><span data-lang="fr">Journal d'audit</span><span data-lang="en" hidden>Audit log</span></h3><p><span data-lang="fr">Chaque connecteur trace ce qui est lu, proposé et validé.</span><span data-lang="en" hidden>Each connector traces what is read, proposed and approved.</span></p></div>
+          <div class="card"><h3><span data-lang="fr">Révocation simple</span><span data-lang="en" hidden>Simple revocation</span></h3><p><span data-lang="fr">Désactiver ou révoquer un accès reste immédiat et local.</span><span data-lang="en" hidden>Disabling or revoking access stays immediate and local.</span></p></div>
+          <div class="card"><h3><span data-lang="fr">Portabilité</span><span data-lang="en" hidden>Portability</span></h3><p><span data-lang="fr">Votre mémoire s'exporte : l'arbre de travail vous appartient, pas de verrouillage.</span><span data-lang="en" hidden>Your memory exports: the work tree is yours, no lock-in.</span></p></div>
+        </div>
+
+        <div class="split" style="margin-top:44px">
+          <div class="card block-red">
+            <h3><span data-lang="fr">Bloqué sans validation (L5)</span><span data-lang="en" hidden>Blocked without approval (L5)</span></h3>
+            <div class="checklist">
+              <div class="check"><span data-lang="fr">Envoyer un message externe</span><span data-lang="en" hidden>Send an external message</span></div>
+              <div class="check"><span data-lang="fr">Publier</span><span data-lang="en" hidden>Publish</span></div>
+              <div class="check"><span data-lang="fr">Supprimer</span><span data-lang="en" hidden>Delete</span></div>
+              <div class="check"><span data-lang="fr">Modifier une permission</span><span data-lang="en" hidden>Change a permission</span></div>
+              <div class="check"><span data-lang="fr">Engager une dépense</span><span data-lang="en" hidden>Commit a payment</span></div>
+              <div class="check"><span data-lang="fr">Signer ou soumettre</span><span data-lang="en" hidden>Sign or submit</span></div>
+              <div class="check"><span data-lang="fr">Écrire dans un CRM en production</span><span data-lang="en" hidden>Write to a production CRM</span></div>
+            </div>
+          </div>
+          <div class="card">
+            <h3><span data-lang="fr">Autorisé sans friction</span><span data-lang="en" hidden>Allowed without friction</span></h3>
+            <div class="checklist">
+              <div class="check"><span data-lang="fr">Lire et synthétiser selon la surface autorisée</span><span data-lang="en" hidden>Read and summarize within the authorized surface</span></div>
+              <div class="check"><span data-lang="fr">Qualifier et router un signal en capture</span><span data-lang="en" hidden>Qualify and route a signal into a capture</span></div>
+              <div class="check"><span data-lang="fr">Préparer un brouillon sans envoi automatique</span><span data-lang="en" hidden>Prepare a draft with no automatic send</span></div>
+              <div class="check"><span data-lang="fr">Produire un projet, une décision, un handover</span><span data-lang="en" hidden>Produce a project, a decision, a handover</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="notice" style="margin-top:34px">
+          <span data-lang="fr">Le site public est séparé du runtime. Aucun chemin, port, secret ou donnée privée n'est exposé. Une passe anti-fuite automatique contrôle le package avant toute distribution.</span><span data-lang="en" hidden>The public site is separated from the runtime. No path, port, secret or private data is exposed. An automated leak-check gates the package before any distribution.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><div class="footer-legal">© 2026 Kairros — MEMIA BPOS. <a href="/">← <span data-lang="fr">Retour</span><span data-lang="en" hidden>Home</span></a></div></div>
+  </footer>
+  <script src="/assets/js/app.js" defer></script>
+</body>
+</html>
