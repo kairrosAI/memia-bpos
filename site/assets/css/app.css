@@ -20,7 +20,13 @@ body{
   font-family:var(--font-ui);font-size:17px;line-height:1.6;
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
 }
-[hidden]{display:none !important}
+[hidden]:not([data-lang]){display:none !important}
+/* Bilingual visibility is driven by <html lang> — English is the default.
+   Higher-specificity lang rules override the inline hidden on the inactive
+   language, so there is no flash of the wrong language before JS runs. */
+[data-lang]{display:none}
+html[lang="fr"] [data-lang="fr"],
+html[lang="en"] [data-lang="en"]{display:revert}
 h1,h2,h3{font-family:var(--font-display);color:var(--ink);line-height:1.12;letter-spacing:-.02em;margin:0}
 h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:600}
 h2{font-size:clamp(1.6rem,3.2vw,2.4rem);font-weight:600}

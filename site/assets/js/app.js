@@ -5,7 +5,7 @@
    default is fully crawlable and the EN version is complete, not partial. */
 (function () {
   var STORE = "memia-lang";
-  var DEFAULT = "fr";
+  var DEFAULT = "en";
 
   function currentLang() {
     try { return localStorage.getItem(STORE) || DEFAULT; } catch (e) { return DEFAULT; }
@@ -13,10 +13,9 @@
 
   function setLang(lang) {
     if (lang !== "fr" && lang !== "en") lang = DEFAULT;
+    // Visibility is CSS-driven off <html lang> (see app.css). We only set the
+    // attribute; the inline hidden spans are overridden by the lang rules.
     document.documentElement.lang = lang;
-    document.querySelectorAll("[data-lang]").forEach(function (el) {
-      el.hidden = el.getAttribute("data-lang") !== lang;
-    });
     // placeholders / aria via data-ph-fr / data-ph-en
     document.querySelectorAll("[data-ph-fr]").forEach(function (el) {
       el.setAttribute("placeholder", el.getAttribute("data-ph-" + lang) || el.getAttribute("data-ph-fr"));
